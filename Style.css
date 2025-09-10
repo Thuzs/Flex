@@ -3,34 +3,49 @@
     padding: 0;
     box-sizing: border-box;
 }
-.circulos_roxo {
+.circulos_roxos {
     width: 100vw;
-    height: 200px;
+    height: 240px;
     background-color:rgb(185, 129, 185);
     display: flex;
     justify-content: right;
     align-items: last baseline;
     
 }
-.circulos_roxo div{
-    width: 100px;
-    height: 100px;
+.circulos_roxos div{
+    width: 120px;
+    height: 120px;
     background-color:rgba(157, 75, 157, 0.963);
     border-radius: 50%;
     margin: 0 5px;
 }
-.circulos_verde{
+.circulos_verdes{
     width: 100vw;
-    height: 200px;
+    height: 240px;
     background-color: rgb(163, 193, 163);
     display: flex;
     justify-content: right;
     align-items: center;
 }
-.circulos_verde div{
-    width: 100px;
-    height: 100px;
+.circulos_verdes div{
+    width: 120px;
+    height: 120px;
     background-color: rgb(72, 158, 72);
+    border-radius: 50%;
+    margin: 0 5px;
+}
+.circulos_vermelhos{
+    width: 100vw;
+    height: 240px;
+    background-color: rgb(211, 152, 152);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circulos_vermelhos div{
+    width: 120px;
+    height: 120px;
+    background-color: rgb(139, 52, 52);
     border-radius: 50%;
     margin: 0 5px;
 }
